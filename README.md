@@ -1,4 +1,4 @@
-# Golden template: governed no-code to DevOps
+# Golden template
 
 A starter repo for non-developers building apps with the GitHub Copilot app, with enterprise guardrails already in place.
 Contains a tiny working app (Dispute Intake Tracker, synthetic data), a container build, security scanning, and agentic workflows that coach the author.
